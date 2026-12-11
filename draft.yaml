@@ -7,3 +7,9 @@ models:
     description: text nullable
     user_id: id:user
     category_id: id:category
+
+controllers:
+  Category:
+    resource: api
+  Post:
+    resource: api
